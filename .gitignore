@@ -1,0 +1,4 @@
+.venv
+__init__.*
+gs_pretraitement/__pycache__
+gs_pretraitement/__init__.*
